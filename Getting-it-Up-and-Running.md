@@ -13,7 +13,7 @@ I will give you information to set it up on a Linux OS and a Windows OS:
 
 5. Enter in the next line into the terminal and press enter `pip install -r requirements.txt`
 
-6. Enter in the next line into the terminal and again press enter `python start.py`
+6. Enter in the next line into the terminal and again press enter `python main.py`
 
 ### Linux (Ubuntu/Debian)
 
