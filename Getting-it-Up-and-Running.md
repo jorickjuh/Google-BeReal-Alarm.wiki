@@ -1,5 +1,3 @@
-Welcome to the Google-BeReal-Alarm wiki!
-
 I will give you information to set it up on a Linux OS and a Windows OS:
 
 
