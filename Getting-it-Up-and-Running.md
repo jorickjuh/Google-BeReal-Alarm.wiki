@@ -9,11 +9,13 @@ I will give you information to set it up on a Linux OS and a Windows OS:
 
 3. Extract the zip
 
-4. Click on the explorer location box and type { cmd } and press enter
+4. Edit the contents from config.yml
 
-5. Enter in the next line into the terminal and press enter `pip install -r requirements.txt`
+5. Click on the explorer location box and type { cmd } and press enter
 
-6. Enter in the next line into the terminal and again press enter `python main.py`
+6. Enter in the next line into the terminal and press enter `pip install -r requirements.txt`
+
+7. Enter in the next line into the terminal and again press enter `python main.py`
 
 ### Linux (Ubuntu/Debian)
 
